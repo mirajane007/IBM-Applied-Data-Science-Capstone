@@ -1,6 +1,6 @@
 # Falcon 9 first-stage landing analysis
 
-Sage Avery Chesterfield, IBM Applied Data Science Capstone
+Azimah Aziz, IBM Applied Data Science Capstone
 
 Can historical launch records predict a successful first-stage landing? The course label includes successful ocean tests, so positive predictions do not guarantee a reusable booster.
 
