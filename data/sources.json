@@ -1,0 +1,14 @@
+{
+  "rockets.json": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/VbmjUw14jGPt8E8_Hb6lQA/rockets.json",
+  "launchpads.json": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/XnXIdEANhnOV_Zs5xtbWgQ/launchpads.json",
+  "payloads.json": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/6bVXawUSEJdtD1EHI9TQTg/payloads.json",
+  "cores.json": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/edwB5Rch3YxgP_Kcq3Fqog/cores.json",
+  "API_call_spacex_api.json": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/API_call_spacex_api.json",
+  "wiki.html": "https://en.wikipedia.org/w/index.php?title=List_of_Falcon_9_and_Falcon_Heavy_launches&oldid=1027686922",
+  "dataset_part_1.csv": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/dataset_part_1.csv",
+  "Spacex.csv": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/labs/module_2/data/Spacex.csv",
+  "dataset_part_2.csv": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/dataset_part_2.csv",
+  "spacex_launch_geo.csv": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/spacex_launch_geo.csv",
+  "dataset_part_3.csv": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/dataset_part_3.csv",
+  "spacex_launch_dash.csv": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBM-DS0321EN-SkillsNetwork/datasets/spacex_launch_dash.csv"
+}

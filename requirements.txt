@@ -1,0 +1,10 @@
+pandas==2.2.3
+numpy==2.3.5
+matplotlib==3.10.8
+scikit-learn==1.8.0
+folium==1.0.0
+requests==2.34.2
+beautifulsoup4==4.15.0
+dash==4.5.2
+plotly==7.2.0
+ipykernel==7.4.0
